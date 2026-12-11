@@ -10,7 +10,7 @@ open the grid is:
   exhausted from its own side instead of flooding the open grid.
 * Corridor mazes (serpentine, perfect, spiral: under 55% open cells)
   have frontiers of a cell or two, where whole-grid shifts waste their
-  width. Those run a flat cell BFS over the padded grid bytes,
+  width.  Those run a flat cell BFS over the padded grid bytes,
   expanding the smaller frontier, which walks each corridor cell once.
 """
 
